@@ -4,7 +4,7 @@
   "license": "MIT",
   "exports": "./mod.ts",
   "imports": {
-    "@onamea/types": "jsr:@onamea/types@^0.5.2"
+    "@onamea/types": "npm:@onamea/types@0.5.7"
   },
   "tasks": {
     "compile": "deno compile --allow-env --output onamea --include ./src/worker.ts ./src/main.ts",

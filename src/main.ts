@@ -4,6 +4,7 @@ import {
   displayFingerprint, 
   toNameKey,
   isCryptoName,
+  cryptoNames,
   isXPub,
   isFingerprintedName,
   parseName,
@@ -31,7 +32,7 @@ if (isName(nameArg) === false && isFingerprintedName(nameArg) === false) {
 }
 
 if (isCryptoName(cryptoName) === false) {
-  console.error(`Unsupported crypto name: ${ cryptoName } (Ed25519, ECDSA, Schnorr are supported)`)
+  console.error(`Unsupported crypto name: ${ cryptoName } (${ cryptoNames.join(", ") } are supported)`)
   Deno.exit(1)
 }
 
